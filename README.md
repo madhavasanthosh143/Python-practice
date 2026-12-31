@@ -11,6 +11,14 @@ include their expected output in the source docstring and the index below.
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
+## Push practice changes
+
+After completing a practice, push all new and modified files to GitHub:
+
+```powershell
+.\practice_push.ps1 "Practice: logical operators"
+```
+
 The test suite launches every example as a separate Python process and checks
 its expected output. FastAPI is tested with its in-process `TestClient`. The
 Boto3 example uses Botocore `Stubber`; it does not connect to AWS or require
