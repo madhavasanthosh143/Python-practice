@@ -1,4 +1,4 @@
-# Xenovex Python Developer + DevOps Interview Prep
+# Python Practice
 
 A runnable study pack with 20 standalone Python interview programs and focused
 FastAPI, SQLite, and Boto3 examples. All examples are small, commented, and
